@@ -154,6 +154,7 @@
   max-width: 142px;
   max-height: 54px;
   object-fit: contain;
+  transform: scale(1.05);
 }
 
 @media (max-width: 767px) {
@@ -165,11 +166,6 @@
     max-width: 112px;
     max-height: 42px;
   }
-}
-
-body.home .elementor-element-19bbb8a {
-  background-color: #373b40;
-  padding: 12px 0;
 }
 
 .elementor-element-740f644 .joben-client-logos__grid {
