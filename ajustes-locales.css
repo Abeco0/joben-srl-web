@@ -111,3 +111,18 @@
 .joben-project-card {
   scroll-margin-top: 24px;
 }
+
+.containeriz .elementor-widget__width-initial {
+  max-width: 100%;
+  width: 100% !important;
+}
+
+.containeriz .elementor-widget-heading .elementor-heading-title {
+  font-size: clamp(2rem, 3.5vw, 2.75rem) !important;
+  line-height: 1.12 !important;
+}
+
+.containeriz .elementor-widget-text-editor {
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.5;
+}
