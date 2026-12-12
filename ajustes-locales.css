@@ -226,10 +226,24 @@
 .elementor-element-2b8bc5b .joben-corinza-credit__logo {
   display: block;
   height: auto;
-  max-height: 33px;
-  max-width: 90px;
+  max-height: 28px;
+  max-width: 76px;
   object-fit: contain;
   width: auto;
+}
+
+.elementor-element-75d18bc {
+  align-items: center;
+  gap: 8px;
+}
+
+.elementor-element-75d18bc .elementor-element-d9be875 p {
+  margin: 0;
+}
+
+.elementor-element-75d18bc .elementor-element-d9be875 .elementor-widget-container,
+.elementor-element-75d18bc .elementor-element-2b8bc5b .elementor-widget-container {
+  margin: 0 !important;
 }
 
 @media (max-width: 767px) {
@@ -238,7 +252,7 @@
   }
 
   .elementor-element-2b8bc5b .joben-corinza-credit__logo {
-    max-height: 29px;
-    max-width: 80px;
+    max-height: 25px;
+    max-width: 68px;
   }
 }
