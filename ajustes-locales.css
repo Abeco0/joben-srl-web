@@ -220,6 +220,7 @@
   display: inline-flex;
   gap: 12px;
   text-decoration: none;
+  transform: translateY(3px);
   white-space: nowrap;
 }
 
