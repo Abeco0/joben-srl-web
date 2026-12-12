@@ -1,0 +1,16 @@
+PÁGINA WEB JOBEN
+
+Abre index.html en un navegador para ver el sitio en esta computadora.
+Conserva toda esta carpeta y sus subcarpetas: contienen las páginas, imágenes,
+estilos y archivos necesarios para la copia local.
+
+Para publicar el sitio con GitHub Pages, consulta README.md. La carpeta raíz
+del repositorio debe conservar index.html y todas las subcarpetas del sitio.
+
+El formulario de contacto prepara un mensaje en WhatsApp al número que figura
+en la página. El visitante debe revisar y enviar el mensaje desde WhatsApp;
+necesita conexión a Internet.
+
+Algunos enlaces, como políticas, mapas y redes sociales, apuntan a sitios
+externos y también requieren Internet. Antes de publicar el sitio, revisa
+esos enlaces, los datos de contacto y la configuración del hosting y dominio.

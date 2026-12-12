@@ -1,0 +1,113 @@
+.joben-menu {
+  border: 0;
+  border-radius: 8px;
+  max-width: min(90vw, 420px);
+  padding: 28px;
+  width: 100%;
+}
+
+.joben-menu::backdrop {
+  background: rgba(0, 0, 0, .65);
+}
+
+.joben-menu__close {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: block;
+  font-size: 24px;
+  margin-left: auto;
+}
+
+.joben-menu nav {
+  display: grid;
+  gap: 16px;
+  padding: 12px;
+}
+
+.joben-menu nav a {
+  color: #222;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.joben-menu nav a:hover,
+.joben-menu nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.joben-info-section {
+  margin: 56px auto;
+  max-width: 1200px;
+  padding: 32px 24px;
+  color: #333;
+  font-family: var(--e-global-typography-text-font-family, "Sora", sans-serif);
+}
+
+.joben-info-section__eyebrow {
+  color: #570906;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+
+.joben-info-section__title {
+  color: #1b1b1b;
+  font-family: var(--e-global-typography-primary-font-family, "Sora", sans-serif);
+  font-size: clamp(30px, 3.2vw, 44px);
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 12px;
+}
+
+.joben-info-section__intro {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.55;
+  margin: 0 0 24px;
+  max-width: 760px;
+}
+
+.joben-info-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+
+.joben-info-card {
+  border: 1px solid rgba(0, 0, 0, .12);
+  border-top: 2px solid #570906;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.joben-info-card h3 {
+  color: #570906;
+  font-family: var(--e-global-typography-primary-font-family, "Sora", sans-serif);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.joben-info-card p,
+.joben-info-card li {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+.joben-info-card p:last-child {
+  margin-bottom: 0;
+}
+
+.joben-info-card ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.joben-project-card {
+  scroll-margin-top: 24px;
+}
