@@ -208,3 +208,37 @@
     max-height: 56px;
   }
 }
+
+.elementor-element-2b8bc5b {
+  max-width: 100%;
+  width: auto !important;
+}
+
+.elementor-element-2b8bc5b .joben-corinza-credit {
+  align-items: center;
+  color: #fff;
+  display: inline-flex;
+  gap: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.elementor-element-2b8bc5b .joben-corinza-credit__logo {
+  display: block;
+  height: auto;
+  max-height: 33px;
+  max-width: 90px;
+  object-fit: contain;
+  width: auto;
+}
+
+@media (max-width: 767px) {
+  .elementor-element-2b8bc5b .joben-corinza-credit {
+    gap: 10px;
+  }
+
+  .elementor-element-2b8bc5b .joben-corinza-credit__logo {
+    max-height: 29px;
+    max-width: 80px;
+  }
+}
