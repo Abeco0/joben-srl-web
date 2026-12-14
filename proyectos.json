@@ -1,0 +1,173 @@
+{
+  "477": {
+    "carpeta": "proyectos-explotacion-del-tajo-s_f8e259",
+    "sector": "Minería",
+    "años": [
+      2026
+    ],
+    "categorias": [
+      "Movimiento de tierras",
+      "Obras civiles",
+      "Vías"
+    ],
+    "ubicacion": "Proyecto Minero Tía María",
+    "alcance": "La vía alterna AR-834 forma parte de la infraestructura vial del Proyecto Minero Tía María. El alcance comprende la construcción de la vía y el movimiento de tierras asociado.",
+    "relacionados": [
+      528,
+      601
+    ],
+    "nombre": "Construcción de vía alterna AR-834",
+    "imagen": "ar834-via-alterna.webp",
+    "cliente": "",
+    "galeria": [
+      "ar834-via-alterna.webp",
+      "ar834-frente-de-trabajo.webp",
+      "ar834-maquinaria.webp"
+    ],
+    "referencial": false
+  },
+  "528": {
+    "carpeta": "proyecto-accesos-a-piezometros",
+    "sector": "",
+    "años": [
+      2026
+    ],
+    "categorias": [
+      "Movimiento de tierras",
+      "Obras civiles",
+      "Accesos"
+    ],
+    "ubicacion": "",
+    "alcance": "El estudio hidrogeológico requería llegar a las ubicaciones de los piezómetros. Los trabajos de movimiento de tierras y obras civiles se concentraron en habilitar los accesos a esos puntos de estudio.",
+    "relacionados": [
+      477,
+      601
+    ],
+    "nombre": "Construcción de accesos a piezómetros",
+    "imagen": "piezometros-compactador.webp",
+    "cliente": "",
+    "galeria": [],
+    "referencial": false
+  },
+  "600": {
+    "carpeta": "proyecto-avis-el-fiscal",
+    "sector": "Infraestructura civil",
+    "años": [
+      2025,
+      2026
+    ],
+    "categorias": [
+      "Obras civiles"
+    ],
+    "ubicacion": "El Fiscal",
+    "alcance": "La obra se centró en la infraestructura sanitaria del AVIS El Fiscal. La intervención para Southern Copper / Southern Perú comprendió el mejoramiento de los servicios higiénicos entre 2025 y 2026.",
+    "relacionados": [
+      477,
+      601
+    ],
+    "nombre": "Mejoramiento de los Servicios Higiénicos del AVIS El Fiscal",
+    "imagen": "avis-obra-civil.webp",
+    "cliente": "Southern Copper / Southern Perú",
+    "galeria": [],
+    "referencial": true
+  },
+  "601": {
+    "carpeta": "proyecto-tia-maria-accesos-a-garitas",
+    "sector": "Minería",
+    "años": [
+      2025
+    ],
+    "categorias": [
+      "Accesos"
+    ],
+    "ubicacion": "Proyecto Minero Tía María",
+    "alcance": "La intervención comprendió dos frentes de trabajo en Tía María. Se delimitó el derecho superficial del proyecto y se mejoraron los accesos hacia las garitas de control.",
+    "relacionados": [
+      477,
+      528
+    ],
+    "nombre": "Delimitación del Derecho Superficial Tía María y Accesos a Garitas",
+    "imagen": "ar834-frente-de-trabajo.webp",
+    "cliente": "Southern Copper / Southern Perú",
+    "galeria": [],
+    "referencial": true
+  },
+  "602": {
+    "carpeta": "proyecto-dique-bocatoma-siguas",
+    "sector": "Público · Agrario",
+    "años": [],
+    "categorias": [
+      "Obras hidráulicas"
+    ],
+    "ubicacion": "Sector Bocatoma, Siguas, Arequipa",
+    "alcance": "Los trabajos hidráulicos en el sector Bocatoma comprendieron el retiro de sedimentos acumulados y la conformación del dique en Siguas.",
+    "relacionados": [
+      603,
+      605
+    ],
+    "nombre": "Descolmatación y Conformación de Dique Sector Bocatoma – Siguas",
+    "imagen": "siguas-bocatoma.webp",
+    "cliente": "",
+    "galeria": [],
+    "referencial": false
+  },
+  "603": {
+    "carpeta": "proyecto-diques-cayarani",
+    "sector": "Público · Local",
+    "años": [],
+    "categorias": [
+      "Obras hidráulicas",
+      "Defensas ribereñas"
+    ],
+    "ubicacion": "Cayarani, Condesuyos, Arequipa",
+    "alcance": "El alcance abarcó tres ríos del distrito de Cayarani. En los cauces de Challa, Umachulco y Huancasaya se realizaron trabajos de descolmatación y conformación de diques.",
+    "relacionados": [
+      602,
+      605
+    ],
+    "nombre": "Descolmatación y Conformación de Diques en Cayarani",
+    "imagen": "cayarani-diques.webp",
+    "cliente": "",
+    "galeria": [],
+    "referencial": false
+  },
+  "604": {
+    "carpeta": "proyecto-canales-cabanaconde",
+    "sector": "Público · Riego",
+    "años": [],
+    "categorias": [
+      "Obras hidráulicas",
+      "Canales de riego"
+    ],
+    "ubicacion": "Cabanaconde, Caylloma, Arequipa",
+    "alcance": "La intervención en la infraestructura de riego comprendió los canales de Antesana y Auqui. Los trabajos incluyeron el retiro de sedimentos y la conformación de los canales en los tramos críticos.",
+    "relacionados": [
+      602,
+      603
+    ],
+    "nombre": "Descolmatación de Canales Críticos en Cabanaconde",
+    "imagen": "cabanaconde-canales.webp",
+    "cliente": "",
+    "galeria": [],
+    "referencial": false
+  },
+  "605": {
+    "carpeta": "proyecto-rio-cotahuasi-tomepampa",
+    "sector": "Público · Infraestructura",
+    "años": [],
+    "categorias": [
+      "Obras hidráulicas"
+    ],
+    "ubicacion": "Tomepampa, La Unión, Arequipa",
+    "alcance": "La intervención en el río Cotahuasi comprendió la descolmatación del cauce en el sector de Tomepampa, la eliminación del material excedente y la conformación de prisma.",
+    "relacionados": [
+      603,
+      602
+    ],
+    "nombre": "Descolmatación Río Cotahuasi y Conformación de Prisma – Tomepampa",
+    "imagen": "cotahuasi-rio.webp",
+    "cliente": "",
+    "galeria": [],
+    "referencial": false
+  }
+}

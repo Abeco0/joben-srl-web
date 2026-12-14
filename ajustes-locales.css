@@ -257,3 +257,57 @@
     max-width: 68px;
   }
 }
+
+/* Compatibilidad de filtros, fichas y formularios con la exportación estática */
+[data-obra][hidden], .joben-info-card[hidden],.elementor-element[hidden],
+.sin-obras[hidden],.vista-cotizacion[hidden],footer [data-post-id][hidden]{display:none!important}
+[data-obra]{cursor:pointer}
+.buscar-obras,.vista-cotizacion{display:grid;gap:12px;width:100%;min-width:0}
+.buscar-obras label,.selector-equipo{display:block;font:inherit;max-width:100%}
+.buscar-obras input,.buscar-obras select,.selector-equipo select{
+  width:100%;margin-top:6px;border:1px solid #937975;border-radius:4px;
+  background:white;color:#302929;font:inherit;font-size:16px;padding:9px;min-height:44px
+}
+.selector-equipo{width:min(420px,100%);margin-bottom:22px}
+.buscar-obras button,.foto-joben button,.vista-cotizacion a{
+  color:white;background:#570e0c;border:0;padding:12px 16px;font:inherit;
+  cursor:pointer;border-radius:4px;text-align:center
+}
+.buscar-obras output,.joben-info-card a{color:#570e0c;font-weight:600}
+.vista-cotizacion p{white-space:pre-wrap;overflow-wrap:anywhere}
+.foto-joben{border:none;padding:12px;max-width:94vw;max-height:94vh}
+.foto-joben::backdrop{background:#000c}
+.foto-joben img{display:block;max-height:78vh;max-width:88vw;object-fit:contain}
+.marca-equipo{display:block;text-align:center;font-size:clamp(16px,2vw,26px);padding:1em 0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,
+.jet-checkboxes-list__item:focus-within{outline:3px solid #b78642!important;outline-offset:3px}
+#consulta,#sostenibilidad,[data-obra]{scroll-margin-top:100px}
+.elementor-widget-heading h1.elementor-heading-title{margin:0;overflow-wrap:anywhere}
+.elementor-element-5c0ea26{overflow-y:auto;max-height:90dvh}
+.jet-checkboxes-list__input:checked + .jet-checkboxes-list__button .jet-checkboxes-list__checked-icon{visibility:visible;opacity:1}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  .elementor-element,.animated{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+}
+
+/* Evitar que el recorrido fuera de pantalla de carruseles y filtros amplíe el documento. */
+.site-main, .elementor-location-archive{overflow-x:clip}
+.e-off-canvas[aria-hidden="true"]{visibility:hidden;overflow:hidden}
+.e-off-canvas__content,.elementor-element-5c0ea26,.elementor-element-31856bc{min-width:0}
+@media(max-width:767px){
+  .e-off-canvas__main{max-width:100vw}
+  .e-off-canvas__content{overflow-y:auto}
+  .elementor-element-5c0ea26{padding-top:44px!important;padding-bottom:64px!important}
+  .elementor-element-5c0ea26 .elementor-widget{max-width:100%}
+  .jet-range__inputs__group{min-width:0}
+}
+
+.buscar-obras label,.buscar-obras output,.jet-range small{color:#fff}
+.buscar-obras .limpiar{border:1px solid #fff;color:#fff;background:#570e0c}
+.panel-obras{margin:0 0 0 auto;padding:0;width:min(100%,400px);height:100dvh;max-height:100dvh;max-width:100vw;border:0;background:#570e0c;overflow:auto}
+.panel-obras::backdrop{background:#0008}
+.panel-obras .e-off-canvas__content{display:block!important;overflow:visible;transform:none!important;width:100%}
+.panel-obras .elementor-element-5c0ea26{background:#570e0c!important;padding:58px 24px 60px!important;max-height:none;overflow:visible}
+.panel-obras .elementor-element-d8e54c3{top:6px!important;right:12px!important;left:auto!important;z-index:2}
+.panel-obras .elementor-element-d8e54c3 svg{width:38px;height:38px}
+.panel-obras .e-n-accordion-item-title-text,.panel-obras .jet-checkboxes-list__label{color:white!important}

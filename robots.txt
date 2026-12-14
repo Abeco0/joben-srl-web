@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abeco0.github.io/joben-srl-web/sitemap.xml
